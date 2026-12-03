@@ -1,2 +1,0 @@
-# map
-Campus Map
